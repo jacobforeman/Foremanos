@@ -1,0 +1,9 @@
+{
+  "_meta": {
+    "note": "Alfred approval queue. Items with band >= 2 require human approval before execution.",
+    "last_updated": null
+  },
+  "queue": [],
+  "completed": [],
+  "rejected": []
+}

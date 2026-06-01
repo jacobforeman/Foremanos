@@ -1,0 +1,10 @@
+{
+  "_meta": {
+    "note": "Stub. Replace with copy from ops/tracker/tracker_data.json (91 leads). On Mac mini: cp ~/Foreman/ops/tracker/tracker_data.json ~/Foreman/alfred/tracker/tracker_data.json",
+    "last_updated": null,
+    "record_count": 0
+  },
+  "prospects": [],
+  "clients": [],
+  "archived": []
+}

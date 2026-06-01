@@ -1,0 +1,13 @@
+{
+  "_meta": {
+    "note": "Runtime HUD state. Managed by hud_server.py. Push from Mac mini to sync.",
+    "last_updated": null
+  },
+  "title": "FOREMAN OPS",
+  "port": 8147,
+  "phase": "3",
+  "status": "nominal",
+  "alfred_status": "gap — alfred_actions.py missing",
+  "hud_running": null,
+  "last_eval": null
+}

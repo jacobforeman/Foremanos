@@ -1,0 +1,11 @@
+{
+  "_meta": {
+    "note": "Schema only. Real 91-lead dataset lives on Mac mini at ~/Foreman/ops/tracker/tracker_data.json. Push from Mac mini to populate.",
+    "last_updated": null,
+    "record_count": 0,
+    "source": "lhotse-systems-division-okc-outbound"
+  },
+  "prospects": [],
+  "clients": [],
+  "archived": []
+}
