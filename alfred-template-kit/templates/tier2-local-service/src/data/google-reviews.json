@@ -1,0 +1,22 @@
+{
+  "source": "Google",
+  "profileUrl": "https://maps.google.com/?cid=YOUR_BUSINESS_CID",
+  "averageRating": 5,
+  "totalReviewCount": 127,
+  "reviews": [
+    {
+      "id": "review-1",
+      "author": "First name or initials (e.g. Sarah M.)",
+      "rating": 5,
+      "text": "Paste the full review text exactly as it appears on Google.",
+      "relativeDate": "2 weeks ago"
+    },
+    {
+      "id": "review-2",
+      "author": "James T.",
+      "rating": 5,
+      "text": "Another review...",
+      "relativeDate": "1 month ago"
+    }
+  ]
+}

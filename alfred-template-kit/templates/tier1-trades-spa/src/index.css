@@ -1,0 +1,79 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700&display=swap');
+
+:root {
+  --sky: #7ec8e3;
+  --sky-light: #b8e4f5;
+  --grass: #5cb85c;
+  --grass-dark: #2e7d32;
+  --grass-deep: #1b5e20;
+  --yellow: #fdd835;
+  --white: #ffffff;
+  --text: #1a1a1a;
+  --text-muted: #4a4a4a;
+  --shadow: 0 4px 20px rgba(27, 94, 32, 0.15);
+  --radius: 12px;
+  --font-display: 'Fredoka', system-ui, sans-serif;
+  --font-body: 'Nunito', system-ui, sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.5;
+  color: var(--text);
+  background: var(--white);
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  min-height: 100svh;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+a {
+  color: var(--grass-deep);
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  line-height: 1.15;
+  margin: 0;
+}
+
+h2 {
+  font-size: clamp(1.75rem, 5vw, 2.25rem);
+  color: var(--grass-deep);
+  text-align: center;
+}
+
+.section {
+  padding: 3rem 1.25rem;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.section-lead {
+  text-align: center;
+  color: var(--text-muted);
+  max-width: 36rem;
+  margin: 0.75rem auto 2rem;
+}
